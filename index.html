@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Otica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+    <header class="fixed top-0 w-full bg-gray-200 z-50">
+    
+        <div class="max-w-7xl mx-auto h-20 flex items-center gap-4 px-4">
+
+            <div class="flex items-center gap-3">
+            <button type="submit" id="openMenu" class="text-2xl">
+                ☰
+            </button>
+            </div>
+        
+            <div class="flex-1 flex justify-center">
+            <input
+                type="text"
+                placeholder="Busque por modelos ou coleções"
+                class="w-full max-w-md px-4 py-2 rounded-md bg-gray-100 "
+            />
+            </div>
+
+            <div class="flex items-center justify-end">
+                <img
+                     src="./assets/logo.otica.jpeg"
+                     alt="Conneted Vision"
+                     class="h-20 w-auto rounded-full mr-2"
+                />
+
+            </div>
+        </div>
+    </header>
+
+
+     <section class="bg-[#55635e] mt-6 sm:mt-10 lg:mt-14 text-white pt-32 pb-20 ">
+
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+
+            <button type="submit" 
+                    class="border border-white/60 text-white px-4 py-1 rounded-full text-sm bg-white/10 background-blur-sm">
+
+                       Nova Coleção 2026
+            </button>
+
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+                   Veja o mundo com novos olhos
+            </h1>
+
+            <p class="mt-2 text-white/80 text-sm sm:text">
+                  Estilo e qualidade em cada detalhe. Descubra óculos que combinam perfeitamente com sua personalidade.
+            </p>
+
+            <a  href="https://site-da-otica.com" rel="noopener noreferrer"
+                target="_blank"
+                class="inline-block bg-[#d8cfc5] text-black px-6 py-3 rounded-md">
+                
+                Explorar Coleções
+            
+            </a>
+
+            <div class="mt-16 space-y-4">
+                <div class="flex flex-col items-center text-center gap-4 md:flex-row md:justify-center">
+
+                    <button type="submit" class="bg-[#d8cfc5] text-black px-4 py-2 rounded-md">
+
+                       Saiba Mais
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="py-20 bg-gray-50">
+
+            <div class="max-w-6xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-10"> Explore por Categoria</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white p-8 rounded-lg shadow"> <span class="font-bold">Óculos de Sol</span> 
+                      <p class="text-gray-600 mb-8">
+                        Proteção e estilo para todos os momentos do seu dia.
+                      </p>    
+                    </div>
+
+
+                    <div class="bg-white p-8 rounded-lg shadow"> <span class="font-bold">Óculos de Grau</span>  
+                         <p class="text-gray-600 mb-8">
+                       Enxergue o mundo com clareza e elegância.
+                      </p> 
+                    </div>
+
+                    <div class="bg-white p-8 rounded-lg shadow "> <span class="font-bold"> Relógios</span> 
+                         <p class="text-gray-600 mb-8">
+                        Complete seu visual com nossos acessórios.
+                      </p> 
+                    </div>
+                </div>
+                </div>
+            </div>
+    </section>
+
+
+
+    <!--sidebar-->
+
+    <div id="sidebar" class="fixed top-0 left-0 h-full w-72 bg-white shadow-lg transform -translate-x-full transition-transform duration-300 z-50">
+    
+        <div class="flex justify-between item-center p-4 border-b">
+            <span class="font-bold"> MENU</span>
+            <button id="closeMenu"> ❌ </button>
+        </div>
+
+    <nav class="flex flex-col gap-4 p-4">
+   
+        <a href="#" class="font-semibold"> Óculos de Sol </a>
+   
+        <a href="#" class="font-semibold"> Óculos de Grau </a>
+   
+        <a href="#" class="font-semibold"> Relógios</a>
+   
+        <a href="#" class="font-semibold"> Outlet</a>
+    </nav>
+    </div>
+
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-40 hidden z-40"></div>
+
+    <main class="pt-20">
+
+        <section class="px-4 py-10 text-center">
+        
+            <img
+            src="./assets/logo.otica.jpeg"
+            alt="Conneted Vision Logo"
+            class="mx-auto mb-6 rounded-full w-32 h-32 object-cover"
+            />
+
+            <p class="text-2xl font-bold mb-4">
+                Estilo, proteção e personalidade em cada olhar
+            </p>
+
+            <p class="text-gray-600 mb-8">
+             
+             Descubra nossa coleção de óculos de sol e grau com design moderno e conforto.
+
+            </p>
+
+        </section>
+
+
+        <section class="px-4 py-8">
+
+            <h2 class="text-4xl font-bold mb-6 text-center ">
+               Nossa Vitrine
+            </h2>
+             <p class="text-gray-600 mb-6 text-center">
+                  Modelos exclusivos selecionados especialmente para você.
+            </p>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+
+ <!--Produtos-->
+
+               
+                 <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-2xl flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/aviador.jpg" alt="Óculos" 
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain mb-3"/>
+                        <p class="text-sm font-bold mt-auto"> Aviador Clássico</p>
+                     <span class="text-gray-400 text-sm line-through"> R$ 499,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 299,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                        </button>
+                    </a>
+
+                    </div>
+                 <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-lg flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/cateye.jpg" alt="Óculos" 
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain mb-3"/>
+                        <p class="text-sm font-bold mt-auto"> Cat Eye Elegante</p>
+                     <span class="text-gray-400 text-sm line-through"> R$ 199,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 149,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                        </button>
+                    </a>
+
+                    </div>
+
+                     <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-lg flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/grau-classico.jpg" alt="Óculos" 
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain mb-3"/>
+                        <p class="text-sm font-bold mt-auto">Grau Clássico</p>
+                       <span class="text-gray-400 text-sm line-through"> R$ 499,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 349,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                            
+                        </button>
+                    </a>
+
+                    </div>
+
+                     <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-lg flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/minimalista.jpg" alt="Óculos" 
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain mb-3 transition-transform lg:scale-105 duration-300"/>
+                        <p class="text-sm font-bold mt-auto">Grau Minimalista</p>
+                      <span class="text-gray-400 text-sm line-through"> R$ 199,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 99,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                        </button>
+                    </a>
+
+                    </div>
+
+                     <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-lg flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/esportivo.jpg" alt="Óculos" 
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain"/>
+                        <p class="text-sm font-bold mt-auto">Modelo Esportivo</p>
+                        <span class="text-gray-400 text-sm line-through"> R$ 399,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 249,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                        </button>
+                    </a>
+
+                    </div>
+
+                     <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-lg flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/quadrado-moderno.jpg" alt="Óculos"
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain"/>
+                        <p class="text-sm font-bold mt-auto">Quadrado Moderno</p>
+                       <span class="text-gray-400 text-sm line-through"> R$ 199,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 149,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                        </button>
+                    </a>
+
+                    </div>
+
+                     <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-lg flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/vintage.webp" alt="Óculos" 
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain"/>
+                        <p class="text-sm font-bold mt-auto">Redondo Vintage</p>
+                       <span class="text-gray-400 text-sm line-through"> R$ 399,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 279,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                        </button>
+                    </a>
+
+                    </div>
+
+                     <div class="bg-white rounded-xl p-4 shadow-sm transition hover:shadow-lg flex flex-col items-center gap-4 border">
+                        <img
+                        src="/assets/wayfarer-premium.jpg" alt="Óculos" 
+                        class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 object-contain "/>
+                        <p class="text-sm font-bold mt-auto">Wayfarer Premium</p>
+                      <span class="text-gray-400 text-sm line-through"> R$ 349,90</span>
+
+                    <span class="text-black-600 font-bold text-lg">
+                        R$ 199,90
+                    </span>
+
+                    <a>
+                        <button class="mt-auto bg-[#55635e] text-white px-4 py-2 rounded-md w-full">
+                            Veja no Site
+                        </button>
+                    </a>
+
+                    </div>
+            </div>
+        </section>
+
+        <section class="px-4 py-12 text-center br-gray-100">
+
+            <h2 class="text-4xl font-bold mb-4"> Encontre o modelo perfeito pra você</h2>
+
+            <p class="text-gray-600 mb-6"> Veja todos os modelos disponíveis na loja oficial.</p>
+
+            <a href="https://loja.chillibeans.com.br"
+            taregt="_blank"
+            class=" bg-blac text-white px-8 py-3 rounded-full inline-block">
+
+            Ver todos os produtos
+
+            </a>
+
+
+        </section>
+
+
+    </main>
+
+
+
+
+
+    <section class="bg-[#55635e] text-white pt-32 pb-20 ">
+
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+
+            <h1 class="text-3xl md:text-4xl font-semibold">
+                   Pronto para encontrar seu estilo ?
+            </h1>
+
+            <p class="text-sm text-gray-200">
+                  Visite nossa loja online e descubra a coleção completa
+            </p>
+
+            <a  href="https://site-da-otica.com" rel="noopener noreferrer"
+                target="_blank"
+                class="inline-block bg-[#d8cfc5] text-black px-6 py-3 rounded-md">
+                
+                Visitar Loja Completa
+            
+            </a>
+
+            <div class="mt-16 space-y-4">
+
+                <p class="text-lg font-medium"> Fique por dentro</p>
+                <p class="text-sm text-gray-300">
+                    Receba Novidades, promoções exclusivas e dicas de estilo
+                </p>
+
+                <div class="flex flex-col items-center text-center gap-4 md:flex-row md:justify-center">
+
+                    <div class="text-green-500 text-3xl mt-2"> ✉️ </div>
+                 
+                    <input
+                    type="email"
+                    placeholder=" Seu melhor e-mail"
+                    class="w-full max-w-sm px-4 py-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-400"
+                    />
+
+                    <button type="submit" class="bg-[#d8cfc5] text-black px-4 py-2 rounded-md">
+
+                        Inscrever-se
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+  
+
+    <script src="script.js"></script>
+
+</body>
