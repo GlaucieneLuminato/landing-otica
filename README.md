@@ -1,7 +1,9 @@
 # 👓 Connected Vision | Landing Page Ótica 2026
 
 <p align="center">
-  <img src="./assets/logo.png" alt="Connected Vision Logo" width="180"/>
+  <img src="![logo otica](https://github.com/user-attachments/assets/3b7e67bd-9512-4f0c-aad2-f503287f5c34)
+" />
+" alt="Connected Vision Logo" width="180"/>
 </p>
 
 <p align="center">
@@ -14,7 +16,7 @@
   <img src="https://img.shields.io/badge/TailwindCSS-Framework-blue" />
 </p>
 
----
+
 
 ## ✨ Sobre o Projeto
 
@@ -26,7 +28,7 @@ A **Connected Vision** é uma landing page moderna e responsiva desenvolvida par
 
 Este projeto foi pensado como **porta de entrada (Landing Page)**, direcionando o usuário para um site completo da ótica, que será desenvolvido posteriormente.
 
----
+
 
 ## 🎯 Objetivos da Landing Page
 
@@ -36,7 +38,7 @@ Este projeto foi pensado como **porta de entrada (Landing Page)**, direcionando 
 - Captar leads via e-mail  
 - Fortalecer identidade visual da marca  
 
----
+
 
 ## 🖥️ Preview do Projeto
 
@@ -47,7 +49,6 @@ Este projeto foi pensado como **porta de entrada (Landing Page)**, direcionando 
 > - Visual Mobile  
 > - Demonstração de navegação
 
----
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -57,7 +58,7 @@ Este projeto foi pensado como **porta de entrada (Landing Page)**, direcionando 
 - **Design Responsivo**
 - **Git & GitHub**
 
----
+
 
 ## 🎨 Funcionalidades
 
@@ -69,7 +70,7 @@ Este projeto foi pensado como **porta de entrada (Landing Page)**, direcionando 
 ✔ Footer com redes sociais e copyright  
 ✔ Estrutura preparada para expansão futura  
 
----
+
 
 ## 📱 Responsividade
 
@@ -79,7 +80,7 @@ O projeto foi desenvolvido com foco em **mobile-first**, garantindo:
 - Ajustes refinados para desktop  
 - Proporção correta de cards e imagens  
 
----
+
 
 ## 🚀 Próximos Passos
 
@@ -89,7 +90,7 @@ O projeto foi desenvolvido com foco em **mobile-first**, garantindo:
 - [ ] Integração com WhatsApp Comercial  
 - [ ] SEO e performance  
 
----
+
 
 ## 👩‍💻 Desenvolvido por
 
