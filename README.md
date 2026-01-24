@@ -1,8 +1,7 @@
 # 👓 Connected Vision | Landing Page Ótica 2026
 
 <p align="center">
-  <img src="![logo otica](https://github.com/user-attachments/assets/3b7e67bd-9512-4f0c-aad2-f503287f5c34)
-"/>
+  <img src="![logo otica](https://github.com/user-attachments/assets/3b7e67bd-9512-4f0c-aad2-f503287f5c34)"/>
 
 </p>
 
@@ -100,6 +99,11 @@ Desenvolvedora Web | Frontend
 🔗 [LinkedIn](#)  
 📸 [Instagram Profissional](#)  
 💻 [GitHub](#)
+
+<img width="1366" height="768" alt="Captura de tela 2026-01-21 130017" src="https://github.com/user-attachments/assets/355f24d9-44fb-4f9d-b428-c86acc8d8473" />
+<img width="1366" height="768" alt="Captura de tela 2026-01-21 125957" src="https://github.com/user-attachments/assets/aabb5c4b-5aca-4cff-8ad5-184ee74bd4f0" />
+<img width="1366" height="768" alt="Captura de tela 2026-01-21 125941" src="https://github.com/user-attachments/assets/e6d64c18-c8b0-416d-886d-74d19a842117" />
+
 
 ---
 
