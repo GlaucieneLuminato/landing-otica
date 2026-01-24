@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="![logo otica](https://github.com/user-attachments/assets/3b7e67bd-9512-4f0c-aad2-f503287f5c34)
-" />
+"/>
 
 </p>
 
