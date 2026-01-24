@@ -1,7 +1,7 @@
 # 👓 Connected Vision | Landing Page Ótica 2026
 
 <p align="center">
-  <img src="![logo otica](https://github.com/user-attachments/assets/f84b4259-efaa-4195-8c0d-a2df60fcdaaf)
+  <img  width="180" height="180" alt="CONNECTED VISION"  src="![logo otica](https://github.com/user-attachments/assets/f84b4259-efaa-4195-8c0d-a2df60fcdaaf)
 "/>
 
 </p>
